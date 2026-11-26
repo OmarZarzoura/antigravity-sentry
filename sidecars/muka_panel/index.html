@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SENTRY</title>
+  <script src="/preload.js"></script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="topbar">
+      <nav id="tabs" class="tabs" role="tablist" aria-label="SENTRY views"></nav>
+      <div class="top-tools">
+        <select id="conv-select" class="conv-select" title="Active session"></select>
+        <button id="refresh-btn" type="button" class="icon-pill" title="Refresh telemetry">🔄</button>
+        <button id="settings-btn" type="button" class="icon-pill" title="SENTRY switches" aria-expanded="false">⚙️</button>
+      </div>
+    </header>
+
+    <section id="settings-drawer" class="settings-drawer hidden" aria-label="SENTRY settings">
+      <div class="settings-grid" id="settings-grid"></div>
+      <div class="budget-row">
+        <label for="budget-input">Prompt budget ($ USD)</label>
+        <input id="budget-input" type="number" min="0" step="0.5" placeholder="None">
+        <button id="budget-save" type="button" class="btn primary sm">Set</button>
+        <button id="budget-clear" type="button" class="btn sm">Off</button>
+      </div>
+    </section>
+
+    <section id="strip" class="strip"></section>
+    <main id="content" class="content"></main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

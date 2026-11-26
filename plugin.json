@@ -1,0 +1,12 @@
+{
+  "name": "muka",
+  "displayName": "SENTRY",
+  "version": "2.0.0",
+  "description": "SENTRY God-Tier Autonomous Overwatch Cockpit: live multi-agent radar, step & diff telemetry, SENTRY Score, Tool Execution Matrix, Extension Ecosystem Overwatch, budget/model guards, and mid-turn steering.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open /sentry overwatch cockpit and show deployed agents & SENTRY Score",
+    "Run /sentry report to inspect spend, cache rate, model discipline, and waste caught",
+    "Turn /sentry guard on so shell deletes ask for confirmation first"
+  ]
+}

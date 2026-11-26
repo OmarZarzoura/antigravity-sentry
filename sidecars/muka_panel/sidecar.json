@@ -1,0 +1,21 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "always",
+  "display_name": "SENTRY",
+  "description": "SENTRY God-Tier Autonomous Overwatch Cockpit: live agent radar, step/diff telemetry, SENTRY Score, Tool Execution Matrix, Ecosystem Overwatch, and mid-turn steering.",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  },
+  "ui_config": {
+    "display_name": "SENTRY",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "SENTRY"
+      }
+    ]
+  }
+}

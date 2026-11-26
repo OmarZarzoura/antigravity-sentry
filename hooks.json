@@ -1,0 +1,56 @@
+{
+  "muka": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./hooks/muka-hook.mjs",
+        "timeout": 10
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./hooks/muka-hook.mjs",
+        "timeout": 10
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "run_command|invoke_subagent|swarm",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/muka-hook.mjs",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/muka-hook.mjs",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "node ./hooks/muka-hook.mjs",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./hooks/muka-hook.mjs",
+        "timeout": 10
+      }
+    ]
+  }
+}
